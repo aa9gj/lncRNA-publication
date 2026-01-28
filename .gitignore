@@ -1,0 +1,81 @@
+# R and RStudio files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Session data
+.httr-oauth
+*.rds
+
+# R package build files
+*.Rcheck/
+*.tar.gz
+
+# Compiled R files
+*.Rout
+*.Rout.fail
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.eps
+*.svg
+
+# Data files (large files should be downloaded from GEO)
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+*.xlsx
+*.xls
+*.gtf
+*.gff
+*.bed
+*.bam
+*.sam
+*.vcf
+*.fasta
+*.fa
+*.fastq
+*.fq
+*.gz
+*.chain
+
+# Temporary files
+*~
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Log files
+*.log
+
+# renv (R environment management)
+renv/library/
+renv/staging/
+renv/sandbox/
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
